@@ -90,6 +90,7 @@ Extraction de la température:
         `temp_f = temp_c * 9.0 / 5.0 + 32.0`
 
 envoie des données à mLab:
+
 `         comand = '{"celcius":"'+str(temp_c)+'","farenheit":"'+str(temp_f)+'"}'`
 
          `os.system('curl -i -X POST -H "Content-Type:application/json" -d '+comand+' https://api.mlab.com/api/1/databases/temperature_raspberry/collections/data_rasp?apiKey=P1k7QvxL9EdwCVkpRJL6NqB-XX9peOlt')`
