@@ -41,9 +41,9 @@
 ## Partage de connexion internet entre un Mac et un Raspberry
 
 Brancher le câble Ethernet de la Raspberry sur du routeur pour obtenir une connexion internet
-Lancer les commandes suivantes :
-* sudo apt-get install bridge-utils
-* sudo nano /etc/network/interfaces
+Lancer les commandes suivantes sur le shell de la raspberry:
+* sudo apt-get install bridge-utils 
+* sudo nano /etc/network/interfaces //édite le fichier
 
 Ajouter les lignes suivantes :
 * "auto br0
