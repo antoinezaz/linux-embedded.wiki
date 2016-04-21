@@ -22,31 +22,30 @@
 
 ## Test de la récupération des données
 
-* * * * Ajouter au fichier /boot/config.txt la ligne suivante : dtoverlay=w1-gpio
-* * * * Relancer le programme: sudo reboot
-* * * * Lancer les commandes suivantes :
-* * * * sudo modprobe w1-gpio
-* * * * sudo modprobe w1-therm
-* * * * cd /sys/bus/w1/devices/
+* Ajouter au fichier /boot/config.txt la ligne suivante : dtoverlay=w1-gpio
+* Relancer le programme: sudo reboot
+* Lancer les commandes suivantes :
+    * sudo modprobe w1-gpio
+    * sudo modprobe w1-therm
+    * cd /sys/bus/w1/devices/
 * * * * ls -> permet de vérifier que l'on récupère bien les données du capteur
 
 ## Création d'un compte sur www.mlab.com
 
-* * * * Récupration de l'API KEY
-* * * * Création d'une nouvelle base de données
-* * * * Création d'une collection
-* * * * Ajouter un éléments avec les champs ID celcius et fahrenheit
-* * * * Activation du data API access
-Partage de connexion internet entre un Mac et un Raspberry :
+* Récupration de l'API KEY
+* Création d'une nouvelle base de données
+* Création d'une collection
+* Ajouter un éléments avec les champs ID celcius et fahrenheit
+* Activation du data API access
+## Partage de connexion internet entre un Mac et un Raspberry
 
 Brancher le câble Ethernet de la Raspberry sur du routeur pour obtenir une connexion internet
 Lancer les commandes suivantes :
-sudo apt-get install bridge-utils
-sudo nano /etc/network/interfaces
+* sudo apt-get install bridge-utils
+* sudo nano /etc/network/interfaces
 Ajouter les lignes suivantes :
-"auto br0
-iface br0 inet dhcp
-bridge_ports wlan0 eth0"
-Création d'un programme en python pour récupérer la température :
-
-Ce programme permet de récupérer la température dans la base de données :
+* "auto br0
+* iface br0 inet dhcp
+* bridge_ports wlan0 eth0"
+## Création d'un programme en python pour récupérer la température
+Ce programme permet de récupérer la température dans la base de données
