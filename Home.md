@@ -15,8 +15,8 @@
 * Broche 1 (GND*) sur la PIN 6 du Respberry Pi
 * Broche 2 (Data**) sur la PIN 7 (GPIO #4) du Respberry Pi
 * Broche 3 (VDD) sur la PIN 1 (3.3V) du Raspberry Pi
-*GND = G sur le capteur
 
+*GND = G sur le capteur
 **Data = S sur le capteur
 
 ## Test de la récupération des données
