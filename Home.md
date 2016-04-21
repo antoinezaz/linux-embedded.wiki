@@ -20,6 +20,8 @@
 
 **Data = S sur le capteur
 
+![](https://github.com/antoinezaz/linux-embedded/blob/master/IMG_20160415_111323.jpg)
+
 ## Test de la récupération des données
 
 * Ajouter au fichier /boot/config.txt la ligne suivante : dtoverlay=w1-gpio
