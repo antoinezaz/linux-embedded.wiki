@@ -98,3 +98,5 @@ envoie des données à mLab:
          `os.system('curl -i -X POST -H "Content-Type:application/json" -d '+comand+' https://api.mlab.com/api/1/databases/temperature_raspberry/collections/data_rasp?apiKey=P1k7QvxL9EdwCVkpRJL6NqB-XX9peOlt')`
 
 ## Récupération des données du serveur mLab sur une application Android
+* Interrogation du serveur toutes les 1/2 secondes pour récupérer les données
+* Affichage des données sur la vue principale
