@@ -37,6 +37,7 @@
 * Création d'une collection
 * Ajouter un éléments avec les champs ID celcius et fahrenheit
 * Activation du data API access
+
 ## Partage de connexion internet entre un Mac et un Raspberry
 
 Brancher le câble Ethernet de la Raspberry sur du routeur pour obtenir une connexion internet
