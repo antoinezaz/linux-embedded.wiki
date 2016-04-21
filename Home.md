@@ -7,8 +7,8 @@
 * Télécharger l'image Raspbian Jessie lite
 * Lecture de la carte SD sur un pc
 * Monter l'image sur la carte SD pour Linux :
-** df -h <- pour lister les partitions
-** Run umount /dev/mmcblk0p1, et umount /dev/mmcblk0p2
+* * df -h <- pour lister les partitions
+* * Run umount /dev/mmcblk0p1, et umount /dev/mmcblk0p2
 ** dd bs=4M if=2016-03-18-raspbian-jessie.img of=/dev/mmcblk0
 
 ## Branchement de la sonde
