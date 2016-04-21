@@ -96,3 +96,5 @@ envoie des données à mLab:
 `         comand = '{"celcius":"'+str(temp_c)+'","farenheit":"'+str(temp_f)+'"}'`
 
          `os.system('curl -i -X POST -H "Content-Type:application/json" -d '+comand+' https://api.mlab.com/api/1/databases/temperature_raspberry/collections/data_rasp?apiKey=P1k7QvxL9EdwCVkpRJL6NqB-XX9peOlt')`
+
+## Récupération des données du serveur mLab sur une application Android
